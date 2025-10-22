@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+    --primary-color: #005eff;
+    --primary-color2: #fffaff;
+    --primary-color3: #02376B;
+    --primary-color4: #000000;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-image: url('https://media.licdn.com/dms/image/v2/D4D12AQFzvny6_sUrOA/article-cover_image-shrink_720_1280/B4DZU8.bsXGkAI-/0/1740484754804?e=2147483647&v=beta&t=QBZeSriEA59ysiF18PGtBHzI9lSboJ4Gx6SaQe2t99I');
+}
+
+nav {
+    text-align: right;
+    background-color: var(--primary-color);
+}
+
+img {
+    position: relative;
+    float: left;
+    top: -52px;
+}
+
+.hecalogo {
+  position: relative;
+  top: 18px;
+  left: 10%;
+}
+
+li, a {
+    display: inline-block;
+    flex-direction: column;
+    padding: 0px 11px;
+    text-decoration: none;
+    line-height: 6.0;
+    position: relative;
+    right: 9%;
+    color: var(--primary-color2);
+    font-weight: bold;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.slideshow-container {
+  max-width: 100%;
+  width: 100%;
+  position: relative;
+  background-position: center;
+  display: block;
+  margin: 0 auto;
+}
+
+.mySlides {
+  display: none;
+  margin: 0 auto;
+}
+
+.prev, .next {
+  cursor: pointer;
+  position: absolute;
+  top: 150px;
+  padding: 16px;
+  margin-top: -22px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.6s ease;
+  user-select: none;
+  margin-right: 80%;
+  background-color: var(--primary-color);
+  border-radius: 12px;
+  height: 4vh;
+  font-size: 20pt;
+  line-height: 1.0;
+  width: 22px;
+}
+
+.next {
+  position: absolute;
+  left: 90%;
+  right: 0;
+  border-radius: 12px;
+  height: 4vh;
+  width: 22px;
+  font-size: 20pt;
+  line-height: 1.0;
+}
+
+h1 {
+  position: absolute;
+  left: 42%;
+  top: 102%;
+  color: var(--primary-color3);
+  font-size: 22pt;
+  font-family:Verdana, Geneva, Tahoma, sans-serif;
+  color: var(--primary-color2);
+}
+
+.saneamento {
+  max-width: 80px;
+  width: 70px;
+  padding-top: 700px;
+  padding-left: 20%;
+  border-radius: 11px;
+  mix-blend-mode: multiply;
+}
+
+.obrasviarias {
+  max-width: 80px;
+  width: 70px;
+  padding-top: 600px;
+  padding-left: 16%;
+  border-radius: 11px;
+  mix-blend-mode: multiply;
+}
+
+.tituloobras {
+  position: relative;
+  top: 640px;
+  color: var(--primary-color2);
+}
+
+.informações {
+  position: absolute;
+  margin-right: 42%;
+  margin-top: 148px;
+}
+
+.construcao {
+  max-width: 80px;
+  width: 76px;
+  padding-top: 550px;
+  padding-left: 14%;
+  border-radius: 12px;
+  mix-blend-mode: multiply;
+}
+
+.tituloconstrucao {
+  position: relative;
+  top: 590px;
+  color: var(--primary-color2);
+}
+
+.butaoinformacoes {
+  margin-top: 148px;
+  margin-right: 22%;
+  position: absolute;
+}
+
+.oleogas {
+  max-width: 80px;
+  padding-top: 39%;
+  padding-left: 13%;
+  width: 79px;
+  border-radius: 12px;
+  mix-blend-mode: multiply;
+}
+
+.titulo {
+  top: 565px;
+  right: 6%;
+  color: var(--primary-color2);
+}
+
+.butao4 {
+  display: block;
+  margin-top: -149px;
+  margin-left: 84%;
+}
+
+.titulo2 {
+  padding-top: 150px;
+  position: relative;
+  right: 44%;
+  width: 120%;
+  font-size: 26pt;
+  color: var(--primary-color4);
+  
+}
+
+iframe {
+  margin-top: 790px;
+  margin-left: -740px;
+  position: absolute;
+}
+
+h2 {
+  position: relative;
+  top: 743px;
+  right: 8%;
+  font-size: 16pt;
+  color: var(--primary-color2);
+}
+
+button {
+  cursor: pointer;
+  position: relative;
+  top: 788px;
+  right: 8%;
+  max-width: 340px;
+  width: 178px;
+  height: 8vh;
+  background-color: var(--primary-color);
+  border-radius: 7px;
+  border: none;
+  color: var(--primary-color2);
+  font-size: 9pt;
+}
+
+.prev:hover, .next:hover {
+  background-color: rgba(0,0,0,0.8);
+}
+
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+.mySlides img {
+    max-height: 500px;
+    position: relative;
+    top: -1px;
+    float: center;
+    max-width: 100%;
+    width: 100%;
+}

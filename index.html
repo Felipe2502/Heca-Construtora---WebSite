@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heca</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <nav>
+        <figure>
+            <img src="hecalogo.png" class="hecalogo" alt="logo" />
+        </figure>
+        <ul>
+            <li><a href="#">INÍCIO</a></li>
+            <li><a href="#">SOBRE NÓS</a></li>
+            <li><a href="#">PORTFÓLIO</a></li>
+            <li><a href="#">CONTATO</a></li>
+        </ul>
+    </nav>
+
+    <div class="slideshow-container">
+
+        <div class="mySlides fade">
+            <img src="primeirafoto1.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides fade">
+            <img src="segundafoto.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides fade">
+            <img src="terceirafoto.jpg" style="width:100%">
+        </div>
+
+        <div class="mySlides fade">
+            <img src="quartafoto.jpg" style="width:100%">
+        </div>
+
+        <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+        <a class="next" onclick="plusSlides(1)">&#10095;</a>
+    </div>
+
+    <div>
+        <h1>Áreas de Atuação</h1>
+        <figure>
+            <img src="saneamentorecursos.jpg" class="saneamento" alt="saneamento" />
+        </figure>
+        <h2>Saneamento e<br> Recursos Hídricos</h2>
+        <form>
+            <button>MAIS INFORMAÇÕES -></button>
+        </form>
+        <figure>
+            <img src="obrasviarias.jpg" class="obrasviarias" />
+        </figure>
+        <h2 class="tituloobras">Obras Viárias e<br> Infraestrutura</h2>
+        <form>
+            <button class="informações">MAIS INFORMAÇÕES -></button>
+        </form>
+        <figure>
+            <img src="construçãocivil.jpg" class="construcao" alt="construçaocivil" />
+        </figure>
+        <h2 class="tituloconstrucao">Construção Civil</h2>
+        <form>
+            <button class="butaoinformacoes">MAIS INFORMAÇÕES -></button>
+        </form>
+        <figure>
+            <img src="oleoegas.jpg" class="oleogas" alt="oleogas" />
+        </figure>
+        <h2 class="titulo">Óleo e Gás</h2>
+        <form>
+            <button class="butao4">MAIS INFORMAÇÕES -></button>
+        </form>
+    </div>
+
+    <div>
+        <h2 class="titulo2">Há mais de 40 anos construindo o futuro</h2>
+        <iframe src="https://heca.com.br/"
+width="600"
+height="400"
+frameborder="0"></iframe>
+    </div>
+
+    <br>
+
+    <div style="text-align:center">
+        <span onclick="currentSlide(1)"></span>
+        <span onclick="currentSlide(2)"></span>
+        <span onclick="currentSlide(3)"></span>
+        <span onclick="currentSlide(4)"></span>
+    </div>
+
+</body>
+
+</html>
